@@ -1,2 +1,2 @@
 # university-projects
-A collection of selected university projects in Data Science, Machine Learning, Artificial Intelligence, and Data Visualization.
+Selected Data Science projects from my university coursework. Each folder holds the project files and a short summary of my part.
