@@ -1,5 +1,5 @@
 # University projects
-Selected Data Science projects from my university coursework. Each folder holds the project files and a short summary of my part.
+Selected Data Science projects from my university coursework. Each project is linked to its own repository, where you can explore its documentation and related work.
 
 ## Projects
 | Project | Course | Description |
